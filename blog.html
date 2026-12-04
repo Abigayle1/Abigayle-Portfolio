@@ -7,11 +7,11 @@
 <title>Blog | Abigayle</title>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="blog-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="wrap bar">
-    <a class="wordmark" href="index.html"><span>Barry</span>Blogs</a>
+    <a class="wordmark" href="index.html"><span>Abby</span>Blogs</a>
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="projects.html">Projects</a>
@@ -21,23 +21,84 @@
     </nav>
   </div>
 </header>
-<main id="main">
-  <section id="blog" class="band">
-    <div class="wrap section">
-      <h1>Blog</h1>
-      <article class="card">
-        <p class="eyebrow">Sample post</p>
-        <h3>What belongs on a portfolio homepage?</h3>
-        <p>A short introduction and a direct path to your work give visitors a place to start.</p>
-        <details>
-          <summary>Read the post</summary>
-          <p>Lead with what you make. Then pick one project that shows how you work and describe the decisions that shaped it. A few specific details about what you tried and what changed can tell a reader more than a long list of tools.</p>
-        </details>
+<main id="main" class="wrap blog-content">
+  <section id="blog" aria-labelledby="blog-title">
+    <div class="section-heading blog-heading">
+      <h1 id="blog-title">Blog</h1>
+      <p>Thoughts, tutorials, and notes on software development and my experience building for the web.</p>
+    </div>
+
+    <div class="blog-controls" hidden>
+      <div class="blog-filters" role="group" aria-label="Filter posts by category">
+        <button type="button" data-category="all" aria-pressed="true">All Posts</button>
+        <button type="button" data-category="tech" aria-pressed="false">Tech</button>
+        <button type="button" data-category="tutorials" aria-pressed="false">Tutorials</button>
+        <button type="button" data-category="career" aria-pressed="false">Career</button>
+        <button type="button" data-category="personal" aria-pressed="false">Personal</button>
+      </div>
+      <label class="blog-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input type="search" aria-label="Search posts" placeholder="Search posts...">
+      </label>
+      <p class="blog-status" role="status"></p>
+    </div>
+
+    <div class="blog-grid">
+      <article class="home-card blog-post" data-category="personal" id="portfolio-homepage">
+        <div class="blog-cover blog-cover-portfolio">
+          <span class="blog-category">Personal</span>
+          <div class="blog-window" aria-hidden="true"><span></span><strong>Portfolio</strong><i></i><i></i></div>
+        </div>
+        <div class="card-content">
+          <h2>What belongs on a portfolio homepage?</h2>
+          <p>A short introduction and a direct path to your work give visitors a place to start.</p>
+          <p class="blog-author"><span aria-hidden="true">A</span> Abigayle McGrowder · Sample post</p>
+          <details>
+            <summary>Read more</summary>
+            <p>Lead with what you make. Then pick one project that shows how you work and describe the decisions that shaped it. A few specific details about what you tried and what changed can tell a reader more than a long list of tools.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="home-card blog-post" data-category="tech tutorials" id="mobile-navigation">
+        <div class="blog-cover blog-cover-navigation">
+          <span class="blog-category">Tech</span>
+          <div class="blog-device" aria-hidden="true"><span></span><i></i><i></i><i></i></div>
+          <div class="blog-device blog-device-wide" aria-hidden="true"><span></span><i></i><i></i><i></i></div>
+        </div>
+        <div class="card-content">
+          <h2>Designing navigation for small screens</h2>
+          <p>Give the most important links room to wrap and make each one easy to tap.</p>
+          <p class="blog-author"><span aria-hidden="true">A</span> Abigayle McGrowder · Sample post</p>
+          <details>
+            <summary>Read more</summary>
+            <p>Try your navigation at a narrow viewport and with larger text. Keep links in a predictable order and leave room around each one so visitors can tap it comfortably.</p>
+          </details>
+        </div>
       </article>
     </div>
   </section>
 </main>
-<footer><div class="wrap bar"><span>BarryBlogs</span><a href="#main">Back to top</a></div></footer>
+<script src="blog.js" defer></script>
+<footer>
+  <div class="wrap home-footer">
+    <div class="bar">
+      <div><a class="wordmark" href="index.html"><span>Abby</span>Blogs</a><p>Building amazing web experiences</p></div>
+      <div class="footer-socials" role="group" aria-label="Social links">
+        <a href="https://github.com/Abigayle1">
+          <img src="github.svg" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/abigayle-mcgrowder/">
+          <img src="linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="https://www.instagram.com/abbie_mcgrowder/">
+          <img src="instagram.svg" alt="Instagram">
+        </a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 AbbyDev. All rights reserved. </p>
+  </div>
+</footer>
 </body>
 </html>
 

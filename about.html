@@ -7,11 +7,11 @@
 <title>About | Abigayle</title>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="about-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="wrap bar">
-    <a class="wordmark" href="index.html"><span>Barry</span>Blogs</a>
+    <a class="wordmark" href="index.html"><span>Abby</span>Blogs</a>
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="projects.html">Projects</a>
@@ -21,19 +21,111 @@
     </nav>
   </div>
 </header>
-<main id="main">
-  <section id="about" class="wrap section">
-    <h1>About</h1>
-    <p>I’m Barry, and this is my space to share what I build and write about what I learn along the way.</p>
+<main id="main" class="wrap about-content">
+  <div class="section-heading about-heading">
+    <h1>About Me</h1>
+    <p>Get to know my background, what I build, and what drives my passion for Software Engineering.</p>
+  </div>
+  <section class="about-grid" aria-labelledby="about-intro">
+    <div>
+      <h2 id="about-intro">Hi, I’m <span>Abigayle McGrowder</span></h2>
+      <p>a software engineering student at the University of Technology, Jamaica. I enjoy building web applications and working across the stack, from designing responsive interfaces to developing APIs, connecting databases, and automating workflows. Some of my favourite projects have started with a problem close to home, like a Book Rental System for my alma mater.</p>
+
+      <p>I attended St. James High School in Montego Bay, where I balanced academics with student leadership, clubs, and sports. I passed 10 CSEC subjects, and 2 City & Guilds, was named my school’s top CSEC student, and ranked among Jamaica’s top performers in Social Studies. In 2022, I received the National Child Month Committee’s Top Academic Achievement Award.</p>
+
+      <p>After St. James High, I went to sixth form at Herbert Morrison Technical High School. At the time, I was interested in a career that combined business and technology. Studying software engineering at UTech gave me a way to bring those interests together through projects that ask both how to build something and who it will help. One of those projects was Off-Route, Dahlia Richards and I developed. We explored how children could stay connected to someone they trusted when a phone was unavailable or unreliable through a clothing-embedded device. We presented it at UTech's 2024 Business Model Competition and was placed fourth. 
+      </p> 
+
+      <p>
+        At UTech, I continued my involvement in student leadership as the Students’ Union representative for the School of Computing and Information Technology for two consecutive academic years 2024 - 2026. I was also accepted into the Intellibus AI Academy Scholarship program, where I’m developing my skills in building AI-driven software. I’m continuing to explore where AI and automation can make software more useful, alongside the fundamentals I enjoy working on, such as reliable back ends and interfaces people can navigate easily.
+      </p>
+
+      <p>
+        Beyond software development, I’m interested in mentorship and student leadership. In my spare time, I experiment with automation projects, dance, skate, and go to the gym. I use this portfolio to share what I’ve built, the decisions behind the work, and what I’m learning along the way.
+      </p>
+      <h3>My Skills</h3>
+      <ul class="tags about-skills" aria-label="Skills">
+          <li>Vue.js</li><li>Tailwind CSS</li><li>JavaScript</li><li>Laravel</li><li>Flutter</li><li>Node.js</li><li>REACT</li><li>Python</li><li>HTML</li><li>C++</li><li>C#</li><li>C</li><li>PostgreSQL</li><li>MySQL</li><li>Firebase</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>XAMPP</li>
+        </ul>
+    </div>
+    <img class="about-portrait" src="Images/Abigayle%20McGrowder.jpg" alt="Portrait of Abigayle">
   </section>
 
-  <section id="contact" class="wrap section">
-    <h2>Contact</h2>
-    <!-- Replace this paragraph with your preferred public contact link. -->
-    <p>Contact details coming soon.</p>
+  <section id="contact" class="about-grid about-contact" aria-labelledby="contact-heading">
+    <div>
+      <h2 id="contact-heading">Get In Touch</h2>
+      <p>Have a project in mind or want to talk about software development? Reach out on LinkedIn or use the form to prepare an email draft.</p>
+      <dl class="contact-details">
+        <div>
+          <dt><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>Email</dt>
+          <dd>mickayliamcgrowder@gmail.com</dd>
+        </div>
+        <div>
+          <dt><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Location</dt>
+          <dd>Jamaica</dd>
+        </div>
+      </dl>
+      <h3>Follow Me</h3>
+      <div class="footer-socials" role="group" aria-label="Social links">
+        <a href="https://github.com/Abigayle1">
+          <img src="github.svg" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/abigayle-mcgrowder/">
+          <img src="linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="https://www.instagram.com/abbie_mcgrowder/">
+          <img src="instagram.svg" alt="Instagram">
+        </a>
+      </div>
+    </div>
+    <form id="contact-form" aria-labelledby="message-heading" data-recipient="">
+      <h2 id="message-heading">Send Me a Message</h2>
+      <div class="about-form-row">
+        <label>Name <input name="name" placeholder="Your name" autocomplete="name" required></label>
+        <label>Email <input name="email" placeholder="Your email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>Subject <input name="subject" placeholder="Subject" required></label>
+      <label>Message <textarea name="message" placeholder="Your message" rows="6" required></textarea></label>
+      <button class="button" type="submit" aria-description="Opens an email draft. Add the recipient before sending." disabled>Send Message</button>
+      <noscript><p>You can reach me through the LinkedIn link.</p></noscript>
+    </form>
   </section>
 </main>
-<footer><div class="wrap bar"><span>BarryBlogs</span><a href="#main">Back to top</a></div></footer>
+<script>
+  const contactForm = document.querySelector('#contact-form');
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const fields = new FormData(contactForm);
+    const subject = encodeURIComponent(fields.get('subject'));
+    const body = encodeURIComponent([
+      fields.get('message'),
+      '',
+      fields.get('name'),
+      fields.get('email')
+    ].join('\r\n'));
+    window.location.href = `mailto:${contactForm.dataset.recipient}?subject=${subject}&body=${body}`;
+  });
+  contactForm.querySelector('button').disabled = false;
+</script>
+<footer>
+  <div class="wrap home-footer">
+    <div class="bar">
+      <div><a class="wordmark" href="index.html"><span>Abby</span>Blogs</a><p>Building amazing web experiences</p></div>
+      <div class="footer-socials" role="group" aria-label="Social links">
+        <a href="https://github.com/Abigayle1">
+          <img src="github.svg" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/abigayle-mcgrowder/">
+          <img src="linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="https://www.instagram.com/abbie_mcgrowder/">
+          <img src="instagram.svg" alt="Instagram">
+        </a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 AbbyDev. All rights reserved. </p>
+  </div>
+</footer>
 </body>
 </html>
 

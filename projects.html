@@ -7,11 +7,11 @@
 <title>Projects | Abigayle</title>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="projects-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="wrap bar">
-    <a class="wordmark" href="index.html"><span>Barry</span>Blogs</a>
+    <a class="wordmark" href="index.html"><span>Abby</span>Blogs</a>
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a aria-current="page" href="projects.html">Projects</a>
@@ -21,21 +21,90 @@
     </nav>
   </div>
 </header>
-<main id="main">
-  <section id="projects" class="wrap section" aria-labelledby="projects-title">
-    <h1 id="projects-title">Projects</h1>
-    <p>Explore the design and development behind this portfolio.</p>
-    <article class="card">
-      <h3>Professional Website</h3>
-      <p>A responsive portfolio built with HTML and CSS. The design pairs a dark navy background with blue fabric texture and warm amber accents.</p>
-      <details>
-        <summary>Read about the design</summary>
-        <p>The header keeps the five main destinations visible. On narrower screens, the navigation moves to a second row. Each page has its own address so visitors can bookmark it.</p>
-      </details>
-    </article>
+<main id="main" class="wrap projects-content">
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="section-heading projects-heading">
+      <h1 id="projects-title">My Projects</h1>
+      <p>A collection of my web development work, prototypes, and hackathon projects.</p>
+    </div>
+    <div class="blog-filters project-filters" role="group" aria-label="Filter projects" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All Projects</button>
+      <button type="button" data-filter="Web" aria-pressed="false">Web</button>
+      <button type="button" data-filter="Prototype" aria-pressed="false">Prototype</button>
+      <button type="button" data-filter="AI" aria-pressed="false">AI</button>
+    </div>
+    <div class="project-grid">
+      <article class="home-card project-card" id="website" data-project-category="Web">
+        <div class="project-art project-cover project-cover-website" aria-hidden="true">
+          <span>AbbyBlogs</span>
+        </div>
+        <div class="card-content">
+          <h2>Professional Website</h2>
+          <p>A responsive portfolio for sharing my projects, writing, and experience.</p>
+          <ul class="tags" aria-label="Project topics"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          
+          <details>
+            <summary>Details</summary>
+            <p>The site uses separate pages for Projects, Blog, About, and Resume, with responsive layouts and a shared stylesheet.</p>
+          </details>
+          <a class="home-link" href="index.html">View website</a>
+        </div>
+      </article>
+      <article class="home-card project-card" id="off-route" data-project-category="Prototype">
+        <div class="project-art project-cover project-cover-off-route" aria-hidden="true">
+          <span>Off-Route</span>
+        </div>
+        <div class="card-content">
+          <h2>Off-Route</h2>
+          <p>A personal safety concept for staying connected when a phone is unavailable or unreliable.</p>
+          <ul class="tags" aria-label="Project topics"><li>Product design</li><li>Hardware concept</li></ul>
+          <p class="project-date"><time datetime="2024-03">March 2024</time></p>
+          <details>
+            <summary>Details</summary>
+            <p>Dahlia Richards and I explored a compact device that could be embedded in clothing and paired with a companion app. We placed fourth in UTech’s 2024 Business Model Competition.</p>
+          </details>
+          <a class="home-link" href="https://past.jamaica-gleaner.com/article/news/20240403/student-innovators-win-10th-utech-business-model-competition">Competition coverage</a>
+        </div>
+      </article>
+      <article class="home-card project-card" id="transiq" data-project-category="AI">
+        <div class="project-art project-cover project-cover-transiq" aria-hidden="true">
+          <span>TransIQ</span>
+        </div>
+        <div class="card-content">
+          <h2>TransIQ</h2>
+          <p>A public transport prototype that helps Jamaican commuters compare route options.</p>
+          <ul class="tags" aria-label="Project topics"><li>Machine learning</li><li>Route planning</li></ul>
+          <p class="project-date"><time datetime="2026-03">March 2026</time></p>
+          <details>
+            <summary>Details</summary>
+            <p>My team built TransIQ at the Intellibus AI Hackathon. It used data collected from the web and machine learning to compare the fastest, cheapest, and most balanced travel plans across options such as JUTC buses and route taxis.</p>
+          </details>
+          <a class="home-link" href="https://www.linkedin.com/posts/abigayle-mcgrowder-75964b2b2_i-attended-the-intellibus-ai-hackathon-held-activity-7446621601632137216-e9Zl">Hackathon recap</a>
+        </div>
+      </article>
+    </div>
   </section>
 </main>
-<footer><div class="wrap bar"><span>BarryBlogs</span><a href="#main">Back to top</a></div></footer>
+<script src="projects.js" defer></script>
+<footer>
+  <div class="wrap home-footer">
+    <div class="bar">
+      <div><a class="wordmark" href="index.html"><span>Abby</span>Blogs</a><p>Building amazing web experiences</p></div>
+      <div class="footer-socials" role="group" aria-label="Social links">
+        <a href="https://github.com/Abigayle1">
+          <img src="github.svg" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/abigayle-mcgrowder/">
+          <img src="linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="https://www.instagram.com/abbie_mcgrowder/">
+          <img src="instagram.svg" alt="Instagram">
+        </a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 AbbyDev. All rights reserved. </p>
+  </div>
+</footer>
 </body>
 </html>
 
